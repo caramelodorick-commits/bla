@@ -1,0 +1,29 @@
+UAU MY DOG DOMINGOS — V2
+=========================
+
+ARQUIVOS
+- index.html: estrutura da loja
+- style.css: visual e responsividade
+- script.js: navegação, catálogo demonstrativo e carrinho
+
+COMO ABRIR
+1. Extraia todos os arquivos para a mesma pasta.
+2. Abra index.html no navegador.
+
+MELHORIAS DESTA VERSÃO
+- Armazenamento local validado e normalizado.
+- Limite de 99 unidades por produto no carrinho.
+- Limites de tamanho nos campos de texto.
+- Política CSP no HTML para restringir scripts, conexões e recursos.
+- Links externos com proteção noopener onde já aplicável.
+- Melhorias de foco por teclado, movimento reduzido e adaptação visual.
+
+LIMITES IMPORTANTES
+Esta versão continua sendo uma vitrine estática. Não possui servidor, banco de dados,
+login real, painel administrativo, estoque sincronizado, pagamentos ou confirmação
+automática de pedidos. Os produtos e preços continuam demonstrativos.
+A CSP inserida no HTML é uma camada de proteção do navegador, mas não substitui
+cabeçalhos de segurança configurados no servidor/host.
+Para publicar com segurança real será necessário implementar backend, autenticação,
+controle de acesso, validação no servidor, banco de dados, HTTPS e integração de
+pagamento em ambiente de testes antes de produção.
